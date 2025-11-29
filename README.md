@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Chirag Dagar</h1>
 <h3 align="center">A passionate Data Analyst from India</h3>
 
+![Image](https://github.com/user-attachments/assets/40d5866d-17dc-4168-8473-3d88226ff15e)
+
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=chiragdagar2016&label=Profile%20views&color=0e75b6&style=flat" alt="chiragdagar2016" />
 </p>
